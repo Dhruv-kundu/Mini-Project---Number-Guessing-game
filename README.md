@@ -119,7 +119,7 @@ If the guess is too low, it’s between 45 and 50.
 
 If you found this project inspiring or would love to collaborate — let’s connect! 🤝
 
-💼 LinkedIn: https://www.linkedin.com/in/dhruv-kundu-ba4976387?utm_source=share_via&utm_content=profile&utm_medium=member_android
+💼 LinkedIn: https://www.linkedin.com/in/DhruvKundu
 
 💻 GitHub: https://github.com/Dhruv-kundu
 
